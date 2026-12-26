@@ -222,11 +222,8 @@ Through this project, the following networking concepts can be explored:
 
 ## 👨‍💻 Author
 
-**Your Name**
-
-Computer Science & Engineering Student
-
-Bangladesh
+**Aminur Refat Faisal**
+CSE, American Internation University-Bangladesh
 
 ---
 
