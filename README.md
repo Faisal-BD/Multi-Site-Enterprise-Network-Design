@@ -222,9 +222,7 @@ Through this project, the following networking concepts can be explored:
 
 ## 👨‍💻 Author
 
-**Aminur Refat Faisal**
-CSE, American Internation University-Bangladesh
-
+**Aminur Refat Faisal** 
 ---
 
 ## ⭐ Acknowledgement
